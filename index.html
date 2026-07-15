@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopCart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <h2>ShopCart</h2>
+
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Products</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+
+       <input type="text" id="search" placeholder="Search products..." onkeyup="searchProduct()">
+        <div class="cart" onclick="openCart()">
+    🛒 Cart (<span id="cart-count">0</span>)
+</div>
+    </nav>
+</header>
+
+
+<section class="hero">
+    <h1>Welcome To ShopCart</h1>
+    <p>Best Products At Best Prices</p>
+</section>
+
+
+<section class="products">
+
+<div class="product-card">
+<img src="watch.jpeg" alt="watch">
+<h3>watch</h3>
+<p>₹1999</p>
+<button onclick="addToCart('watch')">Add To Cart</button>
+</div>
+
+
+<div class="product-card">
+<img src="headphone.jpeg" alt="headphones">
+<h3>headphones</h3>
+<p>₹1499</p>
+<button onclick="addToCart('headphone')">Add To Cart</button>
+</div>
+
+
+<div class="product-card">
+<img src="armycap.jpeg" alt="armycap">
+<h3>army Cap</h3>
+<p>₹499</p>
+<button onclick="addToCart('armycap')">Add To Cart</button>
+</div>
+
+
+<div class="product-card">
+<img src="beg.jpeg" alt="beg">
+<h3>beg</h3>
+<p>₹899</p>
+<button onclick="addToCart('beg')">Add To Cart</button>
+</div>
+
+
+<div class="product-card">
+<img src="book.jpeg" alt="book">
+<h3>book</h3>
+<p>₹299</p>
+<button onclick="addToCart('book')">Add To Cart</button>
+</div>
+
+
+<div class="product-card">
+<img src="iphone.jpeg" alt="iphone">
+<h3>iphone</h3>
+<p>₹59999</p>
+<button onclick="addToCart('iphone')">Add To Cart</button>
+</div>
+<div class="product-card">
+<img src="juice.jpeg" alt="juice">
+<h3>juice</h3>
+<p>₹150</p>
+<button onclick="addToCart('juice')">Add To Cart</button>
+</div>
+
+
+<div class="product-card">
+<img src="laptop.jpeg" alt="laptop">
+<h3>Laptop</h3>
+<p>₹49999</p>
+<button onclick="addToCart('laptop')">Add To Cart</button>
+</div>
+
+
+<div class="product-card">
+<img src="protein.jpeg" alt="protien">
+<h3>protein</h3>
+<p>₹1999</p>
+<button onclick="addToCart('protein')">Add To Cart</button>
+</div>
+
+
+<div class="product-card">
+<img src="shoes.jpeg" alt="shoes">
+<h3>shoes</h3>
+<p>₹2499</p>
+<button onclick="addToCart('shoes')">Add To Cart</button>
+</div>
+
+
+<div class="product-card">
+<img src="speaker.jpeg" alt="speaker">
+<h3>speaker</h3>
+<p>₹999</p>
+<button onclick="addToCart('speaker')">Add To Cart</button>
+</div>
+
+
+<div class="product-card">
+<img src="tshirt.jpeg" alt="tshirt">
+<h3>tshirt</h3>
+<p>₹799</p>
+<button onclick="addToCart('tshirt')">Add To Cart</button>
+</div>
+
+</section>
+
+
+<section class="about">
+<h2>About Us</h2>
+<p>
+ShopCart is an online shopping website where you can find quality products.
+</p>
+</section>
+
+
+<section class="contact">
+<h2>Contact Us</h2>
+<p>Email: m27493118@gmail.com</p>
+<p>Phone: +91 9306304683</p>
+</section>
+<div id="cart-sidebar" class="cart-sidebar">
+
+    <div class="cart-header">
+        <h2>Shopping Cart</h2>
+        <button onclick="closeCart()">✖</button>
+    </div>
+
+    <ul id="cart-items"></ul>
+
+</div>
+
+
+<footer>
+<p>© 2026 ShopCart All Rights Reserved</p>
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
